@@ -18,3 +18,6 @@ class Solution:
                     visited.add(next_num)
         
         return ugly
+if __name__ == "__main__":
+    solution = Solution()
+    print(solution.nthUglyNumber(10))
